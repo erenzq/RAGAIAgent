@@ -1,0 +1,111 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+
+# =========================
+# IDEs / Editors
+# =========================
+
+# IntelliJ / PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/
+
+# =========================
+# Qdrant Storage
+# =========================
+qdrant_storage/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Uploaded PDFs
+# =========================
+uploads/
+data/
+
+# =========================
+# Node
+# =========================
+node_modules/
+
+# =========================
+# Inngest
+# =========================
+.inngest/
+
+# =========================
+# SQLite / DB files
+# =========================
+*.db
+*.sqlite3
+
+# =========================
+# Cache
+# =========================
+.cache/
+
+# =========================
+# macOS/Linux hidden files
+# =========================
+*~
